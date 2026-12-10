@@ -1,0 +1,35 @@
+ScreenPinch 使用條款（免費軟體）
+Copyright (C) 2026 aiforme1225. All rights reserved.
+
+1. 免費使用：個人與商業用途皆可免費使用本軟體，不限電腦台數。
+2. 轉載：可以轉載未經修改的原始發布檔（zip），但不得販售，也不得修改、重新包裝
+   （例如加入其他程式或安裝程式）後散布。
+3. 聲明：不得移除或修改本軟體中的著作權聲明與第三方授權聲明。
+4. 不提供擔保：本軟體依「現狀」提供，不提供任何明示或默示的擔保。作者不負責因使用
+   或無法使用本軟體所造成的任何損失。
+5. 第三方元件：本軟體包含的第三方元件（Qt、zxing-cpp、ONNX Runtime、PaddleOCR 模型、
+   字型等）依各自的授權條款使用，授權全文在程式資料夾的 licenses\ 與 fonts\。
+   這些元件的授權不受本條款限制；例如 Qt 依 LGPL-3.0 授權，您可以自行替換程式資料夾
+   中的 Qt DLL。
+
+----------------------------------------------------------------------
+
+ScreenPinch Terms of Use (Freeware)
+Copyright (C) 2026 aiforme1225. All rights reserved.
+
+1. Free use: You may use this software free of charge for personal and commercial
+   purposes, on any number of computers.
+2. Redistribution: You may redistribute the original, unmodified release file (zip).
+   You may not sell it, or modify or repackage it (for example, bundle it with other
+   programs or an installer) and distribute the result.
+3. Notices: You may not remove or alter the copyright notice or the third-party
+   license notices included with this software.
+4. No warranty: This software is provided "as is", without warranty of any kind,
+   express or implied. The author is not liable for any damages arising from the use
+   of, or inability to use, this software.
+5. Third-party components: Third-party components included with this software (Qt,
+   zxing-cpp, ONNX Runtime, PaddleOCR models, fonts, etc.) are used under their own
+   licenses; the full texts are in the licenses\ and fonts\ folders next to the
+   program. Their licenses are not restricted by these terms; for example, Qt is
+   licensed under the LGPL-3.0, and you may replace the Qt DLLs in the program folder
+   with your own builds.
