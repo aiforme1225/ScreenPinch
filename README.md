@@ -28,7 +28,7 @@ ScreenPinch 是 Windows 10／11 的免費截圖工具，常駐在系統匣，可
 
 1. 到 [Releases](../../releases/latest) 下載 `ScreenPinch-<版本>-win64.zip`。
 2. 解壓縮到任一資料夾，執行 `ScreenPinch.exe`。不需要安裝，也不需要另外安裝 Visual C++ 執行環境。
-3. 系統匣出現圖示後，按 **F1** 截圖、**F3** 把剪貼簿內容貼成貼圖。完整說明在程式資料夾的 `使用說明.md`（系統匣右鍵 →「使用說明」）。
+3. 系統匣出現圖示後，按 **F1** 截圖、**F3** 把剪貼簿內容貼成貼圖。有新版時會跳出通知；更新方式是下載新的 zip 解壓縮，再把舊資料夾裡的 `data` 資料夾複製到新資料夾。完整說明在程式資料夾的 `使用說明.md`（系統匣右鍵 →「使用說明」）。
 
 - **系統需求**：Windows 10／11 64 位元。
 - **資料存放位置**：可攜版預設把設定、截圖歷史、貼圖存在程式旁的 `data` 資料夾，整個資料夾可以帶著走；取消可攜模式後改存在 `%LOCALAPPDATA%\ScreenPinch`。
@@ -52,7 +52,8 @@ ScreenPinch 是 Windows 10／11 的免費截圖工具，常駐在系統匣，可
 ## 隱私
 
 - ScreenPinch 不收集任何使用資料，沒有帳號、廣告或自動上傳。
-- 只有「翻譯」會連網：會把辨識出來的文字（看圖翻譯時是整張截圖）傳到你選的翻譯服務。第一次翻譯前會先詢問；含有機密或個人資料的內容請先確認可以傳到外部服務。
+- **檢查更新**：啟動後每天最多向 GitHub 查詢一次最新版本號，不傳送任何個人資料，有新版時以通知提醒（不會自動下載）。可在「設定 → 一般」取消「自動檢查更新」。
+- **翻譯**：會把辨識出來的文字（看圖翻譯時是整張截圖）傳到你選的翻譯服務。第一次翻譯前會先詢問；含有機密或個人資料的內容請先確認可以傳到外部服務。
 - 翻譯服務的金鑰以 Windows 的 DPAPI 加密保存，只有目前的 Windows 使用者解得開。
 - 截圖歷史可能含有敏感畫面，可在設定中關閉或調整保留張數。
 
@@ -97,7 +98,7 @@ ScreenPinch is a free screenshot tool for Windows 10/11. It sits in the system t
 
 **Download**: get `ScreenPinch-<version>-win64.zip` from [Releases](../../releases/latest), unzip it and run `ScreenPinch.exe`. Switch the UI to English in Settings → General → UI language. The full guide is `UserGuide.md` in the program folder.
 
-**Privacy**: no telemetry, accounts, ads or uploads. Only translation goes online, sending the recognized text (or the whole screenshot for image translation) to the service you choose, after asking you the first time. API keys are encrypted with Windows DPAPI.
+**Privacy**: no telemetry, accounts, ads or uploads. ScreenPinch asks GitHub for the latest version number at most once a day (no personal data; can be turned off in Settings → General). Translation sends the recognized text (or the whole screenshot for image translation) to the service you choose, after asking you the first time. API keys are encrypted with Windows DPAPI.
 
 **License**: freeware, free for personal and commercial use; see [LICENSE.txt](LICENSE.txt). Third-party components are used under their own licenses (Qt under LGPL-3.0, zxing-cpp and PaddleOCR under Apache-2.0, ONNX Runtime under MIT, fonts under SIL OFL 1.1); full texts are in the `licenses\` and `fonts\` folders.
 

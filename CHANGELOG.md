@@ -1,5 +1,10 @@
 # 更新紀錄 / Changelog
 
+## v1.0.1（2026-12）
+
+- 檢查更新：啟動後每天最多查詢一次 GitHub 的最新版本，有新版時通知；系統匣與設定可以手動檢查，可在設定關閉
+- Check for updates: once a day at most after start-up, with a notification when a new version is out; manual check from the tray menu or Settings; can be turned off in Settings
+
 ## v1.0.0（2026-12）
 
 第一個公開版本。First public release.
