@@ -1,6 +1,6 @@
 # ScreenPinch
 
-**[English](#english)**
+**[English](#english)** · **[日本語](#日本語)** · **[한국어](#한국어)**
 
 ScreenPinch 是 Windows 10／11 的免費截圖工具，常駐在系統匣。截圖、標註、把截圖釘在桌面上、辨識文字與翻譯、長截圖、錄製 GIF 與螢幕影片，都在同一個小程式裡完成。免安裝，解壓縮就能用。
 
@@ -168,7 +168,7 @@ ScreenPinch 是 Windows 10／11 的免費截圖工具，常駐在系統匣。截
 
 ## 設定
 
-設定視窗分成一般、快捷鍵、截圖、工具列、輸出、錄製、通知、翻譯八頁。每一頁都可以單獨還原預設值；設定可以匯出、匯入，介面可以切換成英文。
+設定視窗分成一般、快捷鍵、截圖、工具列、輸出、錄製、通知、翻譯八頁。每一頁都可以單獨還原預設值；設定可以匯出、匯入，介面語言可選繁體中文、English、日本語、한국어。
 
 | 一般 | 浮水印 |
 |---|---|
@@ -231,7 +231,7 @@ ScreenPinch 是 Windows 10／11 的免費截圖工具，常駐在系統匣。截
 
 ## English
 
-ScreenPinch is a free screenshot tool for Windows 10/11. It sits in the system tray and lets you capture, annotate, pin screenshots on top of other windows, recognize and translate text, take scrolling screenshots, and record GIFs and screen videos. Portable: just unzip and run. (The screenshots above show the Chinese UI; switch to English in Settings → General → UI language.)
+ScreenPinch is a free screenshot tool for Windows 10/11. It sits in the system tray and lets you capture, annotate, pin screenshots on top of other windows, recognize and translate text, take scrolling screenshots, and record GIFs and screen videos. Portable: just unzip and run. (The screenshots above show the Chinese UI; switch to English, Japanese or Korean in Settings → General → UI language.)
 
 ### Getting started
 
@@ -256,7 +256,7 @@ ScreenPinch is a free screenshot tool for Windows 10/11. It sits in the system t
 - **GIF recording** (Ctrl+Shift+G): 10/15/20 fps, up to 60 seconds, with trimming.
 - **Screen recording** (Ctrl+Shift+R): MP4 or MKV with system audio and microphone, pause, full screen, region or a single window; show clicks and keystrokes, cursor highlight and auto-zoom on clicks; afterwards delete segments, add captions, split or convert to GIF in a small editor.
 - **More**: barcode/QR code decoding, step-by-step capture exported to an image or Word, screen pen, screen magnifier, open local images for annotation.
-- **Settings**: eight pages, per-page reset, export/import, English and Traditional Chinese UI; every shortcut can be changed. Press **H** while capturing to see all shortcuts.
+- **Settings**: eight pages, per-page reset, export/import, UI in Traditional Chinese, English, Japanese and Korean; every shortcut can be changed. Press **H** while capturing to see all shortcuts.
 
 ### Privacy
 
@@ -275,3 +275,101 @@ Freeware, free for personal and commercial use; see [LICENSE.txt](LICENSE.txt). 
 ### Support
 
 If ScreenPinch helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/aiforme1225).
+
+---
+
+## 日本語
+
+ScreenPinch は Windows 10／11 用の無料スクリーンショットツールです。通知領域に常駐し、キャプチャ、注釈、デスクトップへのピン留め、文字認識と翻訳、スクロールキャプチャ、GIF と画面録画をひとつの小さなアプリで行えます。インストール不要で、展開するだけで使えます。（上のスクリーンショットは中国語の画面です。「設定 → 一般 → 表示言語」で日本語に切り替えられます。）
+
+### はじめに
+
+1. [Releases](../../releases/latest) から `ScreenPinch-<バージョン>-win64.zip` をダウンロードします。
+2. 任意の場所に展開して `ScreenPinch.exe` を実行します。インストールも Visual C++ ランタイムの別途導入も不要です。
+3. **F1** でキャプチャ：範囲をドラッグするか検出されたウィンドウをクリックし、**Enter**／**Ctrl+C** でコピー、**Ctrl+S** で保存、**F3** でピン留めします。それ以外のときに **F3** を押すと、クリップボードの内容をピン留めします。
+4. 通知領域のアイコンを右クリックすると、設定、キャプチャ履歴、使い方（プログラムフォルダーの `UserGuide-ja.md`）を開けます。
+
+**更新**：新しいバージョンが出ると通知でお知らせします（通知領域のメニューの「更新を確認…」でも確認できます）。新しいバージョンを展開し、古いプログラムフォルダーの `data` フォルダーを新しいフォルダーにコピーすると、設定、履歴、ピン留め画像を引き継げます。
+
+**データの場所**：既定でポータブルモードがオンなので、すべてプログラムの隣の `data` フォルダーに保存されます。ポータブルモードでない場合は `%LOCALAPPDATA%\ScreenPinch` に保存されます。アンインストールはプログラムを終了してフォルダーを削除するだけです（「Windows 起動時に自動で開始」をオンにしていた場合は先にオフにしてください）。
+
+### 主な機能
+
+- **キャプチャ**：ウィンドウと UI 要素を自動検出（ホイールで入れ子の要素を選択）、拡大鏡とカラーピッカー、方向キーでの微調整、`1920x1080` のようなサイズ指定、画面全体／アクティブウィンドウのクイックキャプチャ、遅延キャプチャ、前回の範囲、外側を透明にする自由形状／多角形のキャプチャ。複数モニター、異なる拡大率、縦向きモニター、HDR に対応。
+- **注釈**：四角形、楕円、直線、矢印（6 種類）、曲線矢印、鉛筆、蛍光ペン、テキストと吹き出し（7 種類、回転可）、番号、18 種類のスタンプ、モザイク、ぼかし、スポットライト、拡大鏡、ピクセル定規、消しゴム、スマート文字消去、メールアドレス・電話番号・身分証やカード番号・住所などの自動マスク（Ctrl+M。検出ルールは台湾の書式向け）。注釈は後から編集でき、すべて元に戻せます。ツールごとに色とスタイルを記憶し、ツールバーもカスタマイズできます。
+- **出力**：コピー（画像はすぐにクリップボードへ）、ファイル名のルール付きで PNG／JPG／BMP／WebP に保存、保存して切り取り（Ctrl+V でファイルを移動）、その場でピン留め、自動の枠と影、文字やロゴの透かし、キャプチャ履歴（既定 30 枚。複数枚の結合も可）。
+- **ピン留め**：スクリーンショットやクリップボードの内容（画像、テキスト、HTML、カラーコード）をすべてのウィンドウの上に表示。拡大縮小、回転、反転、トリミング、透明度、クリック透過、グループ 1～5、吸着付きの複数選択、ピン留め画像への注釈、画像上での文字選択。再起動後も復元され、閉じた画像も元に戻せます。
+- **スクロールキャプチャ**（Ctrl+L）：自動または手動スクロールで自動的につなぎ、固定ヘッダー、フッター、サイドバー、スクロールバーも処理。横方向のスクロールにも対応。
+- **文字認識**：同梱の PP-OCRv6 モデルが PC 上で動作し、ネット接続不要で繁体字・簡体字中国語、英語、日本語などを認識、表にも対応。Ctrl+Shift+X で認識した文字を直接クリップボードへ。Windows 内蔵の OCR も選べます。
+- **翻訳**：OCR ウィンドウでの対訳表示、または選択範囲の横に訳文カード（Ctrl+Shift+Y。キャプチャ中に Y を押すと複数か所を続けて翻訳）。エンジンは Google 翻訳（無料・非公式で、いつ使えなくなってもおかしくありません）、Microsoft Translator、DeepL、Claude、ChatGPT、Gemini（後の 5 つは自分の API キーが必要。AI エンジンはモデル選択と画像翻訳に対応）。翻訳先は原文に合わせて自動で切り替わり、14 言語に対応、エンジンが失敗したときはフォールバック順序で次を使います。日本語の Windows では翻訳先の既定は日本語です。
+- **GIF の記録**（Ctrl+Shift+G）：10／15／20 fps、最長 60 秒、前後のカットも可能。
+- **画面録画**（Ctrl+Shift+R）：MP4 または MKV、システム音声とマイク、一時停止、全画面・範囲・単一ウィンドウ。クリックとキー入力の表示、カーソルの強調、クリック時の自動拡大。録画後は小さなエディターで区間の削除、テキストの追加、分割、GIF への変換ができます。
+- **その他**：バーコード／QR コードの読み取り、ステップキャプチャ（画像または Word に書き出し）、画面ペン、画面拡大鏡、ローカル画像を開いて注釈。
+- **設定**：8 ページ、ページごとに既定値へ戻す、エクスポート／インポート、表示言語は繁體中文・English・日本語・한국어。ショートカットはすべて変更できます。キャプチャ中に **H** を押すとショートカット一覧を表示します。
+
+### プライバシー
+
+テレメトリー、アカウント、広告、アップロードは一切ありません。最新のバージョン番号を GitHub に問い合わせるのは 1 日に 1 回までです（個人情報は送りません。「設定 → 一般」でオフにできます）。文字認識、自動マスク、バーコード読み取りはローカルで動作します。翻訳では、初回に確認したうえで、認識した文字（画像翻訳ではスクリーンショット全体）を選んだサービスに送ります。API キーは Windows DPAPI で暗号化されます。キャプチャ履歴は設定でオフにできます。
+
+### よくある質問
+
+- **F1 を押しても反応しない**：他のアプリが F1 を使っている可能性があります。「設定 → ショートカット」で別のキーにしてください。特定のウィンドウ上でだけ反応しない場合は、そのウィンドウが管理者として実行されている可能性があるので、「設定 → 一般」で「管理者として実行」をオンにします。
+- **SmartScreen の警告**：ScreenPinch はコード署名していないため、初回に「Windows によって PC が保護されました」と表示されることがあります。「詳細情報 → 実行」を押してください。
+- **不具合の報告**：[Issues](../../issues) をご利用ください。通知領域のメニュー →「診断情報を収集…」で、パス・ユーザー名・PC 名を取り除き、スクリーンショットを含まない zip がデスクトップに作られます。
+
+### ライセンス
+
+フリーウェアで、個人・商用を問わず無料で使えます。詳しくは [LICENSE.txt](LICENSE.txt) をご覧ください。サードパーティーのコンポーネントはそれぞれのライセンスで使用しています（Qt は LGPL-3.0、zxing-cpp と PaddleOCR は Apache-2.0、ONNX Runtime は MIT、フォントは SIL OFL 1.1）。全文は `licenses\` と `fonts\` フォルダーにあります。
+
+### 支援
+
+ScreenPinch がお役に立ったら、[Ko-fi でコーヒーをおごって](https://ko-fi.com/aiforme1225)いただけるとうれしいです。
+
+---
+
+## 한국어
+
+ScreenPinch는 Windows 10/11용 무료 화면 캡처 도구입니다. 알림 영역에 상주하며 캡처, 주석, 바탕 화면에 고정, 텍스트 인식과 번역, 스크롤 캡처, GIF와 화면 녹화를 작은 프로그램 하나로 할 수 있습니다. 설치가 필요 없고 압축만 풀면 바로 쓸 수 있습니다. (위 스크린샷은 중국어 화면입니다. 「설정 → 일반 → 표시 언어」에서 한국어로 바꿀 수 있습니다.)
+
+### 시작하기
+
+1. [Releases](../../releases/latest)에서 `ScreenPinch-<버전>-win64.zip`을 내려받습니다.
+2. 아무 곳에나 압축을 풀고 `ScreenPinch.exe`를 실행합니다. 설치도, Visual C++ 런타임을 따로 설치할 필요도 없습니다.
+3. **F1**로 캡처: 범위를 드래그하거나 감지된 창을 클릭한 뒤 **Enter** / **Ctrl+C**로 복사, **Ctrl+S**로 저장, **F3**으로 고정합니다. 그 밖의 때에 **F3**을 누르면 클립보드 내용을 고정 이미지로 붙입니다.
+4. 알림 영역 아이콘을 오른쪽 클릭하면 설정, 캡처 기록, 사용 설명서(프로그램 폴더의 `UserGuide-ko.md`)를 열 수 있습니다.
+
+**업데이트**: 새 버전이 나오면 알림으로 알려 줍니다(알림 영역 메뉴의 「업데이트 확인…」으로도 확인 가능). 새 버전의 압축을 풀고 이전 프로그램 폴더의 `data` 폴더를 새 폴더로 복사하면 설정, 기록, 고정 이미지를 그대로 쓸 수 있습니다.
+
+**데이터 위치**: 기본적으로 포터블 모드가 켜져 있어 모든 데이터가 프로그램 옆의 `data` 폴더에 저장됩니다. 포터블 모드가 아니면 `%LOCALAPPDATA%\ScreenPinch`에 저장됩니다. 제거하려면 프로그램을 끝내고 폴더를 지우면 됩니다(「Windows 시작 시 자동 실행」을 켰다면 먼저 끄세요).
+
+### 주요 기능
+
+- **캡처**: 창과 UI 요소 자동 감지(휠로 안쪽 요소 선택), 돋보기와 색 선택, 방향키 미세 조정, `1920x1080` 같은 크기 직접 입력, 전체 화면 / 현재 창 빠른 캡처, 지연 캡처, 지난번 범위, 바깥을 투명하게 하는 자유형 / 다각형 모양 캡처. 여러 모니터, 서로 다른 배율, 세로 모니터, HDR 지원.
+- **주석**: 사각형, 타원, 직선, 화살표(6가지), 곡선 화살표, 연필, 형광펜, 텍스트와 말풍선(7가지, 회전 가능), 번호, 스탬프 18가지, 모자이크, 흐리기, 스포트라이트, 돋보기, 픽셀 자, 지우개, 스마트 텍스트 지우기, 이메일·전화번호·신분증과 카드 번호·주소 등의 자동 가리기(Ctrl+M, 감지 규칙은 대만 형식 기준). 주석은 나중에도 고칠 수 있고 모두 되돌릴 수 있습니다. 도구마다 색과 스타일을 기억하며 도구 모음도 바꿀 수 있습니다.
+- **출력**: 복사(이미지가 바로 클립보드에 들어감), 파일 이름 규칙으로 PNG / JPG / BMP / WebP 저장, 저장하고 잘라내기(Ctrl+V로 파일 이동), 제자리 고정, 자동 테두리와 그림자, 텍스트나 로고 워터마크, 캡처 기록(기본 30장, 여러 장 이어 붙이기 가능).
+- **고정 이미지**: 스크린샷이나 클립보드 내용(이미지, 텍스트, HTML, 색상 코드)을 모든 창 위에 띄웁니다. 확대·축소, 회전, 뒤집기, 자르기, 투명도, 클릭 통과, 그룹 1~5, 자석 정렬이 되는 여러 개 선택, 고정 이미지에 주석 달기, 이미지 위에서 바로 텍스트 선택. 다시 시작해도 복원되고 닫은 이미지도 되살릴 수 있습니다.
+- **스크롤 캡처**(Ctrl+L): 자동 또는 수동 스크롤로 자동 이어 붙이며 고정 헤더, 푸터, 사이드바, 스크롤 막대도 처리합니다. 가로 스크롤도 지원합니다.
+- **텍스트 인식**: 함께 들어 있는 PP-OCRv6 모델이 PC에서 실행되어 인터넷 없이 번체·간체 중국어, 영어, 일본어 등을 인식하며 표도 지원합니다. Ctrl+Shift+X로 인식한 텍스트를 바로 클립보드에 복사합니다. Windows 내장 OCR도 고를 수 있습니다.
+- **번역**: OCR 창에서 원문과 나란히 번역하거나, 선택 범위 옆에 번역 카드 표시(Ctrl+Shift+Y. 캡처 중에 Y를 누르면 여러 곳을 이어서 번역). 엔진은 Google 번역(무료·비공식이라 언제든 쓸 수 없게 될 수 있음), Microsoft Translator, DeepL, Claude, ChatGPT, Gemini(뒤의 다섯은 본인 API 키 필요, AI 엔진은 모델 선택과 이미지 번역 지원). 번역 대상은 원문에 맞춰 자동으로 바뀌고 14개 언어를 지원하며, 엔진이 실패하면 대체 순서에 따라 다음 엔진을 씁니다. 한국어 Windows에서는 번역 대상의 기본값이 한국어입니다.
+- **GIF 기록**(Ctrl+Shift+G): 10 / 15 / 20 fps, 최대 60초, 앞뒤 자르기 가능.
+- **화면 녹화**(Ctrl+Shift+R): MP4 또는 MKV, 시스템 소리와 마이크, 일시 정지, 전체 화면·범위·창 하나. 클릭과 키 입력 표시, 커서 강조, 클릭 시 자동 확대. 녹화 뒤 작은 편집기에서 구간 삭제, 텍스트 추가, 나누기, GIF 변환을 할 수 있습니다.
+- **그 밖의 기능**: 바코드 / QR 코드 읽기, 단계 캡처(이미지나 Word로 내보내기), 화면 펜, 화면 돋보기, 로컬 이미지 열어 주석 달기.
+- **설정**: 8개 페이지, 페이지별 기본값 복원, 내보내기 / 가져오기, 표시 언어는 繁體中文·English·日本語·한국어. 단축키는 모두 바꿀 수 있습니다. 캡처 중에 **H**를 누르면 단축키를 한눈에 볼 수 있습니다.
+
+### 개인 정보
+
+원격 측정, 계정, 광고, 업로드가 전혀 없습니다. GitHub에 최신 버전 번호를 조회하는 것은 하루에 한 번까지입니다(개인 정보는 보내지 않으며 「설정 → 일반」에서 끌 수 있음). 텍스트 인식, 자동 가리기, 바코드 읽기는 로컬에서 실행됩니다. 번역은 처음에 확인을 받은 뒤 인식한 텍스트(이미지 번역은 스크린샷 전체)를 고른 서비스로 보냅니다. API 키는 Windows DPAPI로 암호화됩니다. 캡처 기록은 설정에서 끌 수 있습니다.
+
+### 자주 묻는 질문
+
+- **F1을 눌러도 반응이 없음**: 다른 프로그램이 F1을 쓰고 있을 수 있습니다. 「설정 → 단축키」에서 다른 키로 바꾸세요. 특정 창 위에서만 안 된다면 그 창이 관리자 권한으로 실행 중일 수 있으니 「설정 → 일반」에서 「관리자 권한으로 실행」을 켜세요.
+- **SmartScreen 경고**: ScreenPinch는 코드 서명이 없어 처음 실행할 때 「Windows의 PC 보호」가 나타날 수 있습니다. 「추가 정보 → 실행」을 누르세요.
+- **버그 신고**: [Issues](../../issues)를 이용해 주세요. 알림 영역 메뉴 → 「진단 정보 수집…」을 누르면 경로·사용자 이름·컴퓨터 이름을 지우고 스크린샷이 없는 zip이 바탕 화면에 만들어집니다.
+
+### 라이선스
+
+프리웨어로, 개인·상업 용도 모두 무료입니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)를 보세요. 서드파티 구성 요소는 각자의 라이선스로 사용합니다(Qt는 LGPL-3.0, zxing-cpp와 PaddleOCR는 Apache-2.0, ONNX Runtime은 MIT, 글꼴은 SIL OFL 1.1). 전문은 `licenses\`와 `fonts\` 폴더에 있습니다.
+
+### 후원
+
+ScreenPinch가 도움이 되었다면 [Ko-fi에서 커피 한 잔 사 주세요](https://ko-fi.com/aiforme1225).

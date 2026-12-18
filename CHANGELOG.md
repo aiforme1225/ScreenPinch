@@ -1,5 +1,11 @@
 # 更新紀錄 / Changelog
 
+## v1.0.2（2026-12）
+
+- 介面新增日文、韓文；附日文、韓文使用說明；日文、韓文 Windows 第一次使用時翻譯預設翻成日文、韓文
+- Japanese and Korean UI, with Japanese and Korean user guides; on Japanese or Korean Windows, translation targets Japanese or Korean by default
+- 日本語・韓国語の画面と使い方を追加 / 일본어·한국어 화면과 사용 설명서 추가
+
 ## v1.0.1（2026-12）
 
 - 檢查更新：啟動後每天最多查詢一次 GitHub 的最新版本，有新版時通知；系統匣與設定可以手動檢查，可在設定關閉
