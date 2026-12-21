@@ -1,5 +1,11 @@
 # 更新紀錄 / Changelog
 
+## v1.0.3（2026-12）
+
+- 介面新增簡體中文、泰文；附簡體中文、泰文使用說明；簡體中文、泰文 Windows 第一次使用時翻譯預設翻成簡體中文、泰文
+- Simplified Chinese and Thai UI, with Simplified Chinese and Thai user guides; on Simplified Chinese or Thai Windows, translation targets that language by default
+- 新增简体中文界面与使用说明 / เพิ่มอินเทอร์เฟซและคู่มือภาษาไทย
+
 ## v1.0.2（2026-12）
 
 - 介面新增日文、韓文；附日文、韓文使用說明；日文、韓文 Windows 第一次使用時翻譯預設翻成日文、韓文
